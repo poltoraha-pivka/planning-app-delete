@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Удаление аккаунта — Моё планирование</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #f9f9f7;
+      color: #1a1a1a;
+      line-height: 1.7;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+
+    header {
+      margin-bottom: 48px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid #e0e0d8;
+    }
+
+    .app-name {
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #5a7a5a;
+      margin-bottom: 8px;
+    }
+
+    h1 {
+      font-size: 28px;
+      font-weight: 700;
+      color: #111;
+      margin-bottom: 8px;
+    }
+
+    h2 {
+      font-size: 17px;
+      font-weight: 700;
+      color: #111;
+      margin: 36px 0 12px;
+    }
+
+    p {
+      margin-bottom: 12px;
+      color: #333;
+    }
+
+    .steps {
+      counter-reset: step;
+      list-style: none;
+      margin: 16px 0 24px;
+    }
+
+    .steps li {
+      counter-increment: step;
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      margin-bottom: 16px;
+    }
+
+    .steps li::before {
+      content: counter(step);
+      min-width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: #C9935A;
+      color: #fff;
+      font-weight: 700;
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .steps li p {
+      margin: 0;
+    }
+
+    .email-block {
+      display: inline-block;
+      background: #f0f5f0;
+      border: 1px solid #c8dcc8;
+      border-radius: 8px;
+      padding: 12px 20px;
+      font-size: 16px;
+      font-weight: 600;
+      color: #2a5a2a;
+      margin: 8px 0 16px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0 24px;
+      font-size: 14px;
+    }
+
+    th {
+      text-align: left;
+      padding: 10px 14px;
+      background: #f0f0eb;
+      font-weight: 600;
+      color: #555;
+      border-bottom: 1px solid #e0e0d8;
+    }
+
+    td {
+      padding: 10px 14px;
+      border-bottom: 1px solid #ededea;
+      color: #333;
+      vertical-align: top;
+    }
+
+    .badge-del {
+      display: inline-block;
+      background: #fde8e8;
+      color: #c0392b;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 4px;
+    }
+
+    .badge-keep {
+      display: inline-block;
+      background: #fff3cd;
+      color: #856404;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 4px;
+    }
+
+    .highlight {
+      background: #f0f5f0;
+      border-left: 3px solid #5a7a5a;
+      padding: 14px 18px;
+      border-radius: 0 8px 8px 0;
+      margin: 16px 0;
+    }
+
+    .highlight p { margin: 0; font-size: 14px; }
+
+    a { color: #5a7a5a; }
+
+    footer {
+      margin-top: 64px;
+      padding-top: 24px;
+      border-top: 1px solid #e0e0d8;
+      font-size: 13px;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <header>
+      <div class="app-name">Моё планирование</div>
+      <h1>Удаление аккаунта и данных</h1>
+    </header>
+
+    <div class="highlight">
+      <p>Вы можете запросить удаление аккаунта и всех связанных данных в любой момент. Данные будут удалены в течение 30 дней.</p>
+    </div>
+
+    <h2>Как запросить удаление</h2>
+
+    <ol class="steps">
+      <li>
+        <p>Отправьте письмо на адрес разработчика с темой <strong>«Удаление аккаунта»</strong></p>
+      </li>
+      <li>
+        <p>Укажите в письме email или идентификатор аккаунта, который хотите удалить</p>
+      </li>
+      <li>
+        <p>Мы подтвердим получение запроса в течение 3 рабочих дней</p>
+      </li>
+      <li>
+        <p>Аккаунт и все данные будут удалены в течение 30 дней с момента подтверждения</p>
+      </li>
+    </ol>
+
+    <p><strong>Email для запросов:</strong></p>
+    <div class="email-block">phone.frodolele@gmail.com</div>
+
+    <h2>Что будет удалено</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Данные</th>
+          <th>Действие</th>
+          <th>Срок</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Аккаунт (email, имя)</td>
+          <td><span class="badge-del">Удаляется</span></td>
+          <td>30 дней</td>
+        </tr>
+        <tr>
+          <td>Все задачи и планы</td>
+          <td><span class="badge-del">Удаляется</span></td>
+          <td>30 дней</td>
+        </tr>
+        <tr>
+          <td>История недель и прогресс</td>
+          <td><span class="badge-del">Удаляется</span></td>
+          <td>30 дней</td>
+        </tr>
+        <tr>
+          <td>Баланс планкоинов и игровой прогресс</td>
+          <td><span class="badge-del">Удаляется</span></td>
+          <td>30 дней</td>
+        </tr>
+        <tr>
+          <td>Push-токен устройства</td>
+          <td><span class="badge-del">Удаляется</span></td>
+          <td>30 дней</td>
+        </tr>
+        <tr>
+          <td>Анонимные агрегированные аналитические данные</td>
+          <td><span class="badge-keep">Сохраняется</span></td>
+          <td>Без привязки к личности</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="highlight">
+      <p>Анонимные аналитические данные (без имени, email и содержимого задач) могут быть сохранены в агрегированном виде для улучшения приложения. Они не позволяют идентифицировать вас лично.</p>
+    </div>
+
+    <h2>Удаление данных на устройстве</h2>
+    <p>
+      Если вы использовали приложение без привязки аккаунта (гостевой режим) —
+      все данные хранятся только на вашем устройстве. Для их удаления
+      достаточно удалить приложение через настройки Android.
+    </p>
+
+    <h2>Дополнительные вопросы</h2>
+    <p>
+      По всем вопросам, связанным с данными, обращайтесь:<br>
+      <a href="mailto:phone.frodolele@gmail.com">phone.frodolele@gmail.com</a>
+    </p>
+    <p>
+      <a href="privacy_policy.html">← Политика конфиденциальности</a>
+    </p>
+
+    <footer>
+      © 2026 Моё планирование. Все права защищены.
+    </footer>
+
+  </div>
+</body>
+</html>
